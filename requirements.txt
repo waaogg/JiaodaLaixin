@@ -1,0 +1,4 @@
+lxml>=5,<7
+pypdf>=6.1,<9
+Pillow>=11.3,<13
+zxing-cpp>=2.3,<4

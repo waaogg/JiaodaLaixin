@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 680" width="320" height="680">
+  <title>兴庆秋色 · 梧桐道</title>
+  <defs>
+    <linearGradient id="honey" x2=".26" y2="1">
+      <stop stop-color="#ffd570"/><stop offset=".55" stop-color="#f5ac34"/><stop offset="1" stop-color="#df7923"/>
+    </linearGradient>
+    <linearGradient id="ink" x2=".6" y2="1">
+      <stop stop-color="#b1763c"/><stop offset=".55" stop-color="#426453"/><stop offset="1" stop-color="#284d47"/>
+    </linearGradient>
+    <path id="tuft" d="m-49 9 7-9-4-1 11-10-3-2 15-3-1-5 9-6 2 5 8-5 4 3 7-7 13 9 8-1-2 5 11 3 9 10-3 3 9 8-8 3 3 6-15-2-3 5-7-2-10 3 1-4-16 6-10-4-8 4-3-5-11 3 2-5Z"/>
+    <g id="leaf">
+      <path fill="currentColor" d="M0 9-14 7l4-4-10-9 11 1-2-8 8 5 3-15 4 14 8-7-2 11 11-2-10 10 5 3-15 3Z"/>
+      <path d="M0 20Q-1 11 1 4L0-17M0 6-14-3M1 4 12-2" fill="none" stroke="#a36131" stroke-width="1.1"/>
+    </g>
+    <g id="plane">
+      <use href="#tuft" transform="translate(-24 -187) scale(1.5 1.85)" fill="#e89a39"/>
+      <use href="#tuft" transform="translate(42 -178) scale(1.53 1.28)" fill="#ef9d2d"/>
+      <use href="#tuft" transform="translate(-18 -224) scale(1.4 1.26)" fill="url(#honey)"/>
+      <use href="#tuft" transform="translate(45 -204) scale(1.15 1.14)" fill="#ffbe35"/>
+      <use href="#tuft" transform="translate(-57 -196) scale(.97 .91)" fill="#f8b43c"/>
+      <use href="#tuft" transform="translate(83 -170) scale(.61 .73)" fill="#ffd572"/>
+      <use href="#tuft" transform="translate(44 -152) scale(.75 .63)" fill="#ec8a30"/>
+      <path fill="url(#ink)" d="m-13 1 5-16 2-32-5-50 8-31-17-39-39-33 27 16-16-30 29 39 11 10-5-49 13 62 19-29 5-40 1 32 34-38-32 44-15 29-4 22 33-28 5-30v24l33-27-34 36-29 34-10 19L4-70 7-9l5 8Z"/>
+      <path fill="#d6bb7f" d="m-7-9 6-66-3-25 8-31-2 59L2-12l4 11-6-3-4-18Zm5-106 3-22-13-24 7 18 1 11-5 22Z"/>
+      <path d="M-7-34-5-8-9-1H8L5-16 4-35Z" fill="#fdf2d4"/>
+      <path d="m-28-176-18-3-20-9m22 9-26 3m40-15-2-19m20 12-15-27m16 20 2-25m44 28 2-22m29 42 9-27m-8 26 25-9m-38 20 28-5 21 6m-73 5 8-35-5-17" stroke="#4b5c43" fill="none" stroke-width="1.3"/>
+      <use href="#tuft" transform="translate(-50 -160) scale(.51 .4)" fill="#f9bb5c"/>
+      <use href="#tuft" transform="translate(5 -211) scale(.35 .38)" fill="#f7b330"/>
+      <use href="#tuft" transform="translate(73 -195) scale(.49 .43)" fill="#f7cb52"/>
+      <path fill="#ffd86b" d="m-14-189 7-5 4 4-5 3Zm51 11 7-7-1 10Zm-7-34-6-8 11 4Zm-85 42 6-7 3 5Zm97 19 12-6-3 7Z"/>
+    </g>
+    <linearGradient id="air" x2="0" y2="1">
+      <stop stop-color="#f2d89a" stop-opacity="0"/><stop offset=".66" stop-color="#ffd678" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#ffe4a1" stop-opacity="0"/>
+    </linearGradient>
+    <g id="lamp" stroke="#21493c">
+      <path d="M0 0V-145q1-10 10-11h15" stroke-width="2.6" fill="none"/>
+      <path d="m-2 0 1-18h2L3 0Zm20-155q1-4 8-4h10l5 3-9 3Z" fill="#284738"/>
+    </g>
+    <g id="walker" fill="#284a41">
+      <path d="m-6-25 2 15-4 9h4l5-10L2-20 4-11 5 0h4L7-15 6-26Z"/>
+      <path d="M-7-42q6-6 13-1l4 8-2 11-16 1-2-11Z" fill="currentColor"/>
+      <circle cy="-48" r="5"/>
+      <rect x="-5.5" y="-41" width="11" height="15" rx="4" stroke="#eed8a1" stroke-width="1"/>
+      <path d="M-4-34h8" stroke="#eed8a1"/>
+    </g>
+  </defs>
+  <path d="M-4 80Q240 144 310 251V571H0Z" fill="url(#air)"/>
+  <g color="#d7842a">
+    <use href="#leaf" transform="translate(87 47) rotate(-29) scale(.35)"/>
+    <use href="#leaf" transform="translate(202 95) rotate(48) scale(.35)"/>
+    <use href="#leaf" transform="translate(162 80) rotate(-109) scale(.64)" color="#f1ac27"/>
+    <use href="#leaf" transform="translate(249 170) rotate(55) scale(.33)"/>
+  </g>
+  <path fill="#efc574" opacity=".55" d="M0 437 210 408 320 443l-94 12 82 6-128 14 72 13-155 13 117 25-97 7 86 21-176-6L0 568Z"/>
+  <path fill="#ffefc1" d="m193 412 34 1 89 67-119 8 83 30-131 19L0 524v-35Z"/>
+  <g opacity=".57">
+    <use href="#plane" transform="translate(198 415) scale(.23)"/>
+    <use href="#plane" transform="translate(222 416) scale(-.32 .29)"/>
+    <use href="#plane" transform="translate(178 418) scale(.36)"/>
+    <use href="#plane" transform="translate(249 425) scale(-.44 .47)"/>
+    <use href="#plane" transform="translate(141 430) scale(.59 .63)"/>
+    <use href="#plane" transform="translate(310 439) scale(-.7 .76)"/>
+    <use href="#lamp" transform="translate(155 428) scale(.45)"/>
+  </g>
+  <path d="M0 418q21-34 40-25 6-13 22-8 9-9 30 5 12-2 27 7l11-2 12 7 14-2 12 6 11 1 14 9L0 479Z" fill="#749354"/>
+  <path d="m0 436 47-6 27-10 17 2 33-9 21 2 5-3 37 5L0 467Zm0 41 198-59L0 489Zm234-57 86 23v5Z" fill="#345e48"/>
+  <use href="#plane" transform="translate(92 450) scale(.89 .99)"/>
+  <use href="#lamp" transform="translate(113 445) scale(.93)"/>
+  <use href="#plane" transform="translate(18 491) scale(1.42 1.48)"/>
+  <use href="#tuft" transform="translate(31 191) scale(.98 .77)" fill="#dd7a26"/>
+  <path d="M-5 286Q32 261 57 193m-10 23 1-34m-24 72 42-32 49-13m-49 13 21-42" fill="none" stroke="#284338" stroke-width="3"/>
+  <use href="#tuft" transform="translate(89 175) scale(.68 .54)" fill="#edaa38"/>
+  <use href="#tuft" transform="translate(125 206) scale(.47 .48)" fill="#ffc950"/>
+  <path d="M0 490 143 455 83 477l122-6-107 14 34 7-58-6 24 11-87 17 86-25Zm112-47 75 5-31 3 54 6-90-6 23-2Zm63-20 36 3-40 1Zm22 23 46-6-10-4 32 2Z" fill="#60805f" opacity=".78"/>
+  <path d="M16 526h82l-31-6 64-4 45 2-81 5 61 5-140 3Zm0 38 79-6-32 9 88 2-38 7-85-2Zm114-91 18-7-4 5 26-2-31 9Z" fill="#f3b53b"/>
+  <use href="#walker" transform="translate(183 435) scale(.53)" color="#d88721"/>
+  <use href="#walker" transform="translate(193 433) scale(.48)" color="#558373"/>
+  <use href="#walker" transform="translate(216 421) scale(.29)" color="#59795e"/>
+  <use href="#walker" transform="translate(234 465) scale(.88)" color="#da772b"/>
+  <path d="M48 509q59-7 173 3l-89 2-7 4Z" fill="#668669" opacity=".65"/>
+  <g stroke="#193f39" stroke-linejoin="round" stroke-linecap="round" transform="translate(85 491) rotate(-4)">
+    <g fill="none" stroke-width="3">
+      <circle r="20"/><circle cx="55" r="20"/>
+      <path d="m0 0 14-24L26 0Zm26 0 16-24H14m41 24L40-34l6-4m-28 7H8m9 7-4-7M24-2l6 11h-6"/>
+    </g>
+    <path d="M39-28h21l-1 13H46Z" fill="#7e9b71"/>
+    <path d="m13-41 19 15-3 9-6 21-6-1 5-24L5-32M16-36 37-28 27-7l-6-2 5-14-17-6Z" fill="#235647"/>
+    <path d="m8-38 2-19 17-9 7 6-3 8-7 9-3 10Z" fill="#e1952b" stroke-width="2"/>
+    <path d="M25-59q9 1 8 7l-1 6 14 7-3 4-18-7-1-6" fill="#ffce55" stroke-width="2"/>
+    <path d="M8-62q4-4 11-2l-1 9-5 12-12-4 2-7Z" fill="#386952"/>
+    <path d="M23-67q2-10 11-7 7 2 4 8l1 3-5-1-1 6-7-5Z" fill="#fbdf99"/>
+    <path d="M23-65q-4-10 5-12 10-2 12 5l-8 4-2-1-3 6Z" fill="#183e35"/>
+  </g>
+  <g color="#db7b24">
+    <use href="#leaf" transform="translate(141 321) rotate(37) scale(.41)"/>
+    <use href="#leaf" transform="translate(197 279) rotate(124) scale(.47)" color="#f1a227"/>
+    <use href="#leaf" transform="translate(71 382) rotate(-62) scale(.33)"/>
+    <use href="#leaf" transform="translate(199 541) rotate(32) scale(.45 .23)"/>
+    <use href="#leaf" transform="translate(46 535) rotate(-26) scale(.63 .32)"/>
+    <use href="#leaf" transform="translate(80 585) rotate(-52) scale(.31)"/>
+    <use href="#leaf" transform="translate(139 608) rotate(112) scale(.8)" color="#ebac31"/>
+    <use href="#leaf" transform="translate(192 647) rotate(68) scale(.27)"/>
+  </g>
+</svg>

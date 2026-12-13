@@ -1,0 +1,11 @@
+.env*
+.venv*/
+.radar*
+__pycache__/
+*.pyc
+*.db*
+*.sqlite*
+*.zip
+*.log
+.notices.json
+qa-output/
