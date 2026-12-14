@@ -4,7 +4,7 @@
 
 Never Gonna Give You Bug 队 · 西安交通大学校园通知助手 · campus-2.3.5
 
-[在线体验](https://campus.waaogg.cn/) · [本地启动](#快速启动) · [代码导览](#代码导览)
+[在线试用](https://campus.waaogg.cn/) · [下载宣传片（720p）](https://github.com/waaogg/JiaodaLaixin/releases/download/promo/intro-720p.mp4) · [本地启动](#快速启动) · [代码导览](#代码导览)
 
 | 开发者 | 分工 |
 | --- | --- |
