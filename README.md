@@ -1,6 +1,7 @@
 # 交大来信
 
-🏆 **2026 年“攀登计划”AI 校园创新黑客松 · 金奖**  
+按你的专业、年级和校区整理校园通知，生成个人日报，追踪感兴趣的活动。
+
 Never Gonna Give You Bug 队 · 西安交通大学校园通知助手 · campus-2.3.5
 
 [在线体验](https://campus.waaogg.cn/) · [本地启动](#快速启动) · [代码导览](#代码导览)
@@ -9,6 +10,10 @@ Never Gonna Give You Bug 队 · 西安交通大学校园通知助手 · campus-2
 | --- | --- |
 | [@WaaoGG](https://github.com/waaogg) | 后端、前端构建 |
 | [@Lucky](https://github.com/lucky-20080504) | 前端视觉设计 |
+
+### 前端视觉设计
+
+[@Lucky](https://github.com/lucky-20080504) 负责「兴庆之秋」的视觉设计。首页以[校园插画](desk/xingqing-autumn.png)为背景，日报和通知详情沿用深绿色主色与墨色正文。想调整这套主题，可以从 [autumn.css](desk/autumn.css) 顶部的颜色变量和 [autumn.js](desk/autumn.js) 中的页面结构入手。
 
 ## 开发思路
 
@@ -66,3 +71,5 @@ python -X utf8 demo.py
 - test_*.py 是自动化测试源码。详细功能、可选 OCR 依赖、模型配置及开发说明见 [Demo 使用说明](Demo使用说明.md)。
 
 本包仅包含应用源码、必要资源和公开演示数据，不含服务凭据、线上数据库、服务器运维配置或虚拟环境。
+
+2026 年“攀登计划”AI 校园创新黑客松金奖作品。
