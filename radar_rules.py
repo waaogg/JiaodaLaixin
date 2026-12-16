@@ -6,6 +6,7 @@ import radar_facts as facts
 from datetime import date,timedelta
 from functools import lru_cache
 
+import radar_store as store
 import radar_match as fit
 import radar_dates as dates_util
 
@@ -176,7 +177,6 @@ def inspect(title,body,event,group,stamp=''):
     return tags,slots,qualifications,how
 
 def combined(raw):
-    import radar_store as store
     # Same date and full title, different publishers. Preserve independent links and versions.
     groups={}
     for a in raw:
@@ -423,7 +423,6 @@ def enrich(a,p,instant,seen=None):
     return a
 
 def feed(c,uid,p=None,instant=None,archive=False):
-    import radar_store as store
     p=p or store.profile(c,uid)
     instant=instant or store.now()
     seen=set()

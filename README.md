@@ -2,9 +2,9 @@
 
 按你的专业、年级和校区整理校园通知，生成个人日报，追踪感兴趣的活动。
 
-Never Gonna Give You Bug 队 · 西安交通大学校园通知助手 · campus-3.0.0
+Never Gonna Give You Bug 队 · 西安交通大学校园通知助手 · campus-2.3.5
 
-[在线试用](https://campus.waaogg.cn/) · [下载宣传片（720p）](https://github.com/waaogg/JiaodaLaixin/releases/download/promo/intro-720p.mp4) · [公开版运行说明](PRODUCTION.md) · [本地启动](#快速启动) · [代码导览](#代码导览)
+[在线试用](https://campus.waaogg.cn/) · [下载宣传片（720p）](https://github.com/waaogg/JiaodaLaixin/releases/download/promo/intro-720p.mp4) · [本地启动](#快速启动) · [代码导览](#代码导览)
 
 | 开发者 | 分工 |
 | --- | --- |
@@ -13,7 +13,7 @@ Never Gonna Give You Bug 队 · 西安交通大学校园通知助手 · campus-3
 
 ### 前端视觉设计
 
-[@Lucky](https://github.com/lucky-20080504) 负责「兴庆之秋」的视觉设计。首页以[校园插画](desk/xingqing-autumn.png)为背景，日报和通知详情沿用深绿色主色与墨色正文。想调整这套主题，可以从 [public.css](desk/public.css) 顶部的颜色变量和 [public-views.js](desk/public-views.js) 中的页面结构入手。
+[@Lucky](https://github.com/lucky-20080504) 负责「兴庆之秋」的视觉设计。首页以[校园插画](desk/xingqing-autumn.png)为背景，日报和通知详情沿用深绿色主色与墨色正文。想调整这套主题，可以从 [autumn.css](desk/autumn.css) 顶部的颜色变量和 [autumn.js](desk/autumn.js) 中的页面结构入手。
 
 ## 开发思路
 
@@ -32,11 +32,9 @@ Never Gonna Give You Bug 队 · 西安交通大学校园通知助手 · campus-3
 项目原创代码采用 [MIT 许可证](LICENSE)。学校公告、第三方内容和标识不在代码许可范围内。
 
 
-学校通知分散在不同栏目。交大来信按学生的身份和关注点整理日报，可以根据一句提问查找多份原文，也可以在暂时没有结果时追踪后续变化。公开版打开就能查。学生档案、收藏、追踪、清单和站内消息保存在当前浏览器，提问在页面内完成。清除网站数据会丢失记录，换浏览器或设备无法自动找回。使用共用设备时，可以在“我的”选择“仅本次使用”。
+学校通知分散在不同栏目。交大来信按学生的身份和关注点整理日报，可以根据一句提问查找多份原文，也可以在暂时没有结果时追踪后续变化。在线体验使用共享示例档案，请勿填写个人隐私。
 
 ## 快速启动
-
-公开版使用独立公共资料库和只读 Web 入口，启动、运行检查与恢复见 [公开版说明](PRODUCTION.md)。下列步骤供本地复现比赛演示使用。
 
 请完整解压，在本目录打开终端，使用 Python 3.10 或以上版本，推荐 3.12。首次安装依赖需要联网。Windows 可双击「启动交大来信.cmd」打开常规版。其他系统可在终端运行下列命令，按需把 python 换成 python3。
 
