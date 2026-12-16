@@ -9,3 +9,10 @@ __pycache__/
 *.log
 .notices.json
 qa-output/
+
+# Local public edition and isolated verification output
+.public-data/
+*.sqlite-*
+*.partial
+*.tgz
+.playwright/

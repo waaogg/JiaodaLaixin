@@ -152,8 +152,13 @@ def links(page,url):
         result.setdefault(canonical(href),item)
     return list(result.values()),nexturl
 
-def article(doc,page,final):
-    from radar_covers import extract_images
+def article(doc,page,final,*,images=True):
+    if images:
+        from radar_covers import extract_images
+    else:
+        # The public worker needs only the presence of a possible poster.
+        def extract_images(node, origin):
+            return bool(node.xpath('.//img[@src]'))
     import radar_facts
     radar_facts.drop_layout(page)
     for el in page.xpath('//script|//style|//noscript|//nav|//footer'):
@@ -215,12 +220,12 @@ def article(doc,page,final):
             return doc
     return doc
 
-def fetch_detail(doc):
+def fetch_detail(doc,*,images=True):
     if 'job.xjtu.edu.cn/' in doc['url']:
         raw=dict(doc,details=[],attachments=[])
         legacy.read_job(raw)
         return dict(doc,body='\n'.join(raw['details'])[:36000],files=raw['attachments'])
-    return article(doc,*load(doc['url']))
+    return article(doc,*load(doc['url']),images=images)
 
 def scan(source, today, deep=False, previous=None, preview=False):
     """Discover candidates only via listing links. Return the actual routes traversed."""
